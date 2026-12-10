@@ -32,30 +32,44 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+
 <!DOCTYPE html>
 
+
+
 <html lang="en">
+
   
 <head>
+
   
   <meta charset="UTF-8" />
   
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
   
   <title>Tech Exhibition 2025</title>
   
+  
   <style>
+    
 
     
     * {
       
+      
       box-sizing: border-box;
+      
       
       font-family: 'Segoe UI', sans-serif;
       
+      
       margin: 0;
       
+      
       padding: 0;
+      
       
     }
     
