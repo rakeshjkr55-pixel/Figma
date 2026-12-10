@@ -33,52 +33,89 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
-
-
-    }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Exhibition 2025</title>
+  <style>
+    * {
     
-    form {
-      
+        
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #000;
+      color: white;
+      overflow-x: hidden;
+    }
+    .section {
+      height: 100vh;
       display: flex;
-      
       flex-direction: column;
-      
-      gap: 0.8rem;
-      
-      width: 80%;
-      
-      max-width: 400px;
-      
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+      background-size: cover;
+      background-position: center;
     }
-    
-    input, select {
-      
-      padding: 10px;
-      
+    .home {
+      background-image: url('bg1.jpg');
+    }
+    .list {
+      background-image: url('bg2.jpg');
+    }
+    .registration {
+      background-image: url('bg3.jpg');
+    }
+    .confirmation {
+      background-image: url('bg4.jpg');
+    }
+    .contact {
+      background-image: url('bg5.jpg');
+    }
+    h1, h2, p {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+    .button {
+      background-color: red;
+      padding: 10px 20px;
+      border: none;
+      color: white;
+      font-weight: bold;
+      margin-top: 1rem;
+      cursor: pointer;
       border-radius: 5px;
-      
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      width: 80%;
+      max-width: 400px;
+    }
+    input, select {
+      padding: 10px;
+      border-radius: 5px;
       border: none;
     }
-    
     .social-icons img {
-      
       width: 30px;
-      
       margin: 0 10px;
-      
       filter: brightness(0) invert(1);
-      
     }
-    
   </style>
   
 </head>
-
-
 <body>
-  
-  <div class="section home" id="home">
     
+  <div class="section home" id="home">
+      
     <img src="logo.png" alt="College Logo" style="width: 100px; margin-bottom: 1rem;">
     <h1 style="color: red; font-size: 2.5rem;">TECH EXHIBITION</h1>
     <p><i>Innovate. Inspire. Impact.</i></p>
@@ -86,7 +123,7 @@ Figma
   </div>
 
   <div class="section list" id="list">
-    
+      
     <h1 style="color: magenta;">TECHNICAL EVENTS</h1>
     <ul>
       <li>⚡ AI & ML Workshop 🤖</li>
@@ -100,7 +137,7 @@ Figma
   </div>
 
   <div class="section registration" id="registration">
-    
+      
     <h2 style="color: aqua;">EVENT REGISTRATION FORM</h2>
     <form onsubmit="event.preventDefault(); location.href='#confirmation';">
       <input type="text" placeholder="Full Name" required />
@@ -129,14 +166,14 @@ Figma
   </div>
 
   <div class="section confirmation" id="confirmation">
-    
+      
     <h1 style="color: magenta;">THANK YOU FOR REGISTERING!</h1>
     <p>🎉 We’ll see you at the Tech Exhibition 2025. 🎉</p>
     <button class="button" onclick="location.href='#contact'">VIEW MORE</button>
   </div>
 
   <div class="section contact" id="contact">
-    
+      
     <h2 style="color: red;">CONTACT & VENUE INFORMATION</h2>
     <p>📍 Saveetha Engineering College</p>
     <p>📅 05 - 05 - 2025</p>
@@ -149,6 +186,9 @@ Figma
   </div>
 </body>
 </html>
+
+
+    
 
 
 ## OUTPUT:
