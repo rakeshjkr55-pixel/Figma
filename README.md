@@ -180,10 +180,7 @@ Figma
 
 ## OUTPUT:
 <img width="1659" height="684" alt="image" src="https://github.com/user-attachments/assets/b1f0c7a5-73b0-49eb-8b79-1377e20625c0" />
-<img width="1659" height="684" alt="image" src="https://github.com/user-attachments/assets/cdca5d53-3a44-4df1-ade0-68c6014f72ec" />
-<img width="1659" height="684" alt="image" src="https://github.com/user-attachments/assets/a1c501a9-00b3-4c2f-b0cf-d004e61ab717" />
-<img width="1659" height="684" alt="image" src="https://github.com/user-attachments/assets/b4579f4d-d5bb-46bb-92b9-55929274399e" />
-<img width="1659" height="684" alt="image" src="https://github.com/user-attachments/assets/87c52bf4-c998-4b86-a0f3-3650779b5e80" />
+
 
 
 
